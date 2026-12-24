@@ -1,0 +1,387 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: uk\n"
+"Language-Team: Ukrainian\n"
+"Last-Translator: iWebDealer\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-24T14:45:16+00:00\n"
+"POT-Creation-Date: 2026-12-22T12:53:33+00:00\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Project-Id-Version: UA Product Feeds for Rozetka, Prom and Google 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ua-product-feeds\n"
+"X-Domain: ua-product-feeds\n"
+"X-Generator: WP-CLI 2.12.0\n"
+
+#. Plugin Name of the plugin
+#: ua-product-feeds.php:3
+msgid "UA Product Feeds for Rozetka, Prom and Google"
+msgstr "UA Product Feeds — фіди для Rozetka, Prom і Google"
+
+#. Description of the plugin
+#: ua-product-feeds.php:4
+msgid "Product feeds of a WooCommerce store for Rozetka, Prom and Google Merchant Center: permanent addresses, prices and stock always up to date, and a list of products that were left out with the reason."
+msgstr "Фіди товарів магазину на WooCommerce для Rozetka, Prom і Google Merchant Center: постійні адреси, завжди актуальні ціни й наявність, а також список пропущених товарів із причиною."
+
+#. Author of the plugin
+#: ua-product-feeds.php:11
+msgid "iWebDealer"
+msgstr "iWebDealer"
+
+#. Author URI of the plugin
+#: ua-product-feeds.php:12
+msgid "https://iwebdealer.com/"
+msgstr "https://iwebdealer.com/"
+
+#: inc/admin.php:19
+#: inc/admin.php:219
+#: inc/admin.php:228
+msgid "Product feeds"
+msgstr "Фіди товарів"
+
+#: inc/admin.php:20
+#: inc/admin.php:61
+#: inc/admin.php:200
+#: inc/admin.php:380
+#: inc/admin.php:430
+#: inc/admin.php:433
+msgid "Feeds"
+msgstr "Фіди"
+
+#: inc/admin.php:77
+msgid "XML for the seller account"
+msgstr "XML для кабінету продавця"
+
+#: inc/admin.php:79
+msgid "In the seller account open “Product management” → “Validator”, paste the address and press “Check”."
+msgstr "У кабінеті продавця відкрийте «Управління товарами» → «Валідатор», вставте адресу й натисніть «Перевірити»."
+
+#: inc/admin.php:80
+msgid "Fix what the validator has found."
+msgstr "Виправте те, що знайшов валідатор."
+
+#: inc/admin.php:81
+msgid "Send the address to Rozetka: they connect it to your seller profile. After that prices and stock are updated every hour."
+msgstr "Надішліть цю адресу Rozetka — її підключать до вашого профілю. Далі ціни й наявність оновлюються щогодини."
+
+#: inc/admin.php:85
+msgid "XML for the import by a link"
+msgstr "XML для імпорту за посиланням"
+
+#: inc/admin.php:87
+msgid "In the Prom account open the import of products and choose the import by a link."
+msgstr "У кабінеті Prom відкрийте імпорт товарів і виберіть імпорт за посиланням."
+
+#: inc/admin.php:88
+msgid "Paste the address and start the import."
+msgstr "Вставте адресу й запустіть імпорт."
+
+#: inc/admin.php:89
+msgid "After that Prom updates prices and stock every 4 hours and the rest once a day."
+msgstr "Далі Prom сам оновлює ціни й наявність раз на 4 години, решту — раз на добу."
+
+#: inc/admin.php:93
+msgid "Also for the Facebook and Instagram catalogue"
+msgstr "Також для каталогу Facebook та Instagram"
+
+#: inc/admin.php:95
+msgid "In Merchant Center open the settings → “Data sources” → “Add product source” → “Add products from a file”."
+msgstr "У Merchant Center відкрийте налаштування → «Джерела даних» → «Додати джерело даних про товари» → «Додати товари з файлу»."
+
+#: inc/admin.php:96
+msgid "Choose the link to the file and paste the address. Google reads it once a day; you can change the time there."
+msgstr "Виберіть посилання на файл і вставте адресу. Google забирає його раз на добу; час можна змінити там само."
+
+#: inc/admin.php:97
+msgid "For Facebook and Instagram: Commerce Manager → the catalogue → “Data sources” → a data feed with scheduled uploads from the same address."
+msgstr "Для Facebook та Instagram: Commerce Manager → каталог → «Джерела даних» → фід даних із завантаженням за розкладом із цієї самої адреси."
+
+#: inc/admin.php:122
+msgid "The feeds cannot be saved: WordPress has no right to write to the uploads folder. Ask your hosting to check it."
+msgstr "Не вдалося зберегти фіди: WordPress не має права писати в теку uploads. Попросіть хостинг перевірити це."
+
+#. translators: %s: time span, e.g. “2 days”.
+#: inc/admin.php:130
+#, php-format
+msgid "The feeds have not been updated for %s: background tasks do not run on this site. Press “Update now” and ask your hosting to turn on WP-Cron."
+msgstr "Фіди не оновлювалися вже %s: на сайті не працюють фонові завдання. Натисніть «Оновити зараз» і попросіть хостинг увімкнути WP-Cron."
+
+#: inc/admin.php:134
+msgid "The site works without HTTPS. Rozetka takes photos only from https:// addresses: ask your hosting for a certificate and change the address in Settings → General."
+msgstr "Сайт працює без HTTPS. Rozetka бере фото лише з адрес https:// — попросіть хостинг додати сертифікат і змініть адресу в Налаштування → Загальні."
+
+#. translators: %s: currency code.
+#: inc/admin.php:138
+#, php-format
+msgid "Prices of the store are in %s. The Rozetka and Prom feeds are made for stores with prices in hryvnias (UAH)."
+msgstr "Ціни магазину — в %s. Фіди Rozetka й Prom розраховані на магазини з цінами в гривні (UAH)."
+
+#: inc/admin.php:152
+msgid "Off"
+msgstr "Вимкнено"
+
+#: inc/admin.php:155
+msgid "Building…"
+msgstr "Збирається…"
+
+#. translators: %s: time span, e.g. “12 minutes”.
+#: inc/admin.php:159
+#, php-format
+msgid "Updated %s ago"
+msgstr "Оновлено %s тому"
+
+#. translators: %s: date and time.
+#: inc/admin.php:163
+#, php-format
+msgid "Updated on %s"
+msgstr "Оновлено %s"
+
+#: inc/admin.php:201
+msgid "Left out"
+msgstr "Пропущені"
+
+#: inc/admin.php:202
+msgid "Settings"
+msgstr "Налаштування"
+
+#: inc/admin.php:210
+msgid "Settings saved. The feeds will be updated in a couple of minutes."
+msgstr "Налаштування збережено. Фіди оновляться за кілька хвилин."
+
+#: inc/admin.php:211
+msgid "The feeds are updated."
+msgstr "Фіди оновлено."
+
+#: inc/admin.php:212
+msgid "The feeds are being updated right now."
+msgstr "Фіди саме оновлюються."
+
+#: inc/admin.php:213
+msgid "There are many products: the rest is being added in the background. Until then the marketplaces get the previous feeds."
+msgstr "Товарів багато — решта додається у фоні. Доти маркетплейси отримують попередні фіди."
+
+#: inc/admin.php:214
+msgid "The feeds are not updated: the files could not be written."
+msgstr "Фіди не оновлено: не вдалося записати файли."
+
+#: inc/admin.php:223
+msgid "Update now"
+msgstr "Оновити зараз"
+
+#: inc/admin.php:278
+msgid "The feeds are being built for the first time — usually it takes a minute or two. You can close this page: the work goes on in the background."
+msgstr "Фіди збираються вперше — зазвичай це хвилина-дві. Сторінку можна закрити: робота триває у фоні."
+
+#: inc/admin.php:281
+msgid "Marketplaces take the products of the store from these addresses by themselves. You paste an address into the account of a marketplace only once."
+msgstr "Маркетплейси самі забирають товари за цими адресами. Адресу досить вставити в кабінет один раз."
+
+#. translators: %s: feed name.
+#: inc/admin.php:303
+#, php-format
+msgid "Address of the %s feed"
+msgstr "Адреса фіда %s"
+
+#. translators: %s: feed name.
+#: inc/admin.php:304
+msgid "Copied"
+msgstr "Скопійовано"
+
+#: inc/admin.php:304
+msgid "Copy"
+msgstr "Копіювати"
+
+#: inc/admin.php:305
+msgid "Open"
+msgstr "Відкрити"
+
+#. translators: %s: number of products.
+#: inc/admin.php:313
+#, php-format
+msgid "%s product in the feed"
+msgid_plural "%s products in the feed"
+msgstr[0] "%s товар у фіді"
+msgstr[1] "%s товари у фіді"
+msgstr[2] "%s товарів у фіді"
+
+#: inc/admin.php:315
+msgid "No products yet"
+msgstr "Товарів ще немає"
+
+#. translators: %s: number of products.
+#: inc/admin.php:323
+#, php-format
+msgid "%s left out"
+msgid_plural "%s left out"
+msgstr[0] "%s пропущено"
+msgstr[1] "%s пропущено"
+msgstr[2] "%s пропущено"
+
+#: inc/admin.php:329
+msgid "Where do I paste the address?"
+msgstr "Куди вставити адресу?"
+
+#: inc/admin.php:340
+msgid "The feed is off: at its address the marketplace gets “Not found”."
+msgstr "Фід вимкнено: за його адресою маркетплейс бачить «Не знайдено»."
+
+#: inc/admin.php:341
+msgid "Turn it on in the settings"
+msgstr "Увімкнути в налаштуваннях"
+
+#: inc/admin.php:348
+msgid "The feeds are updated by themselves: a couple of minutes after a product, its price or stock changes, and every hour."
+msgstr "Фіди оновлюються самі: за кілька хвилин після зміни товару, ціни чи наявності та щогодини."
+
+#: inc/admin.php:363
+msgid "All feeds are off."
+msgstr "Усі фіди вимкнено."
+
+#: inc/admin.php:365
+msgid "All published products are in the feeds."
+msgstr "Усі опубліковані товари — у фідах."
+
+#: inc/admin.php:367
+msgid "The feeds are not ready yet. The products that do not get into them will be listed here, with the reason."
+msgstr "Фіди ще не готові. Тут буде список товарів, які до них не потрапили, з причиною."
+
+#: inc/admin.php:374
+msgid "These products are published, but the marketplaces do not get them. Fix the reason, and the product will be in the feed in a couple of minutes."
+msgstr "Ці товари опубліковано, але маркетплейси їх не отримують. Виправте причину — і товар сам з’явиться у фіді за кілька хвилин."
+
+#: inc/admin.php:378
+msgid "Product"
+msgstr "Товар"
+
+#: inc/admin.php:379
+msgid "Why"
+msgstr "Чому"
+
+#: inc/admin.php:400
+msgid "All feeds"
+msgstr "Усі фіди"
+
+#. translators: %s: how many products are left out.
+#: inc/admin.php:410
+#, php-format
+msgid "Here are the first 200 products of each feed; %s are left out in all."
+msgstr "Тут — перші 200 товарів кожного фіда; усього пропущено %s."
+
+#: inc/admin.php:438
+msgid "At the address of a feed that is off the marketplace gets “Not found”."
+msgstr "За адресою вимкненого фіда маркетплейс бачить «Не знайдено»."
+
+#: inc/admin.php:442
+msgid "Shop name"
+msgstr "Назва магазину"
+
+#: inc/admin.php:445
+msgid "At the top of the feed. Empty — the site name."
+msgstr "На початку фіда. Порожньо — назва сайту."
+
+#: inc/admin.php:449
+msgid "Company"
+msgstr "Компанія"
+
+#: inc/admin.php:452
+msgid "Rozetka and Prom: the seller, e.g. “FOP Ivanenko I. I.”. Empty — the shop name."
+msgstr "Rozetka і Prom: продавець, наприклад «ФОП Іваненко І. І.». Порожньо — назва магазину."
+
+#: inc/admin.php:456
+msgid "Manufacturer"
+msgstr "Виробник"
+
+#: inc/admin.php:459
+msgid "For products without a brand. Rozetka needs a manufacturer: without it such products are left out of the Rozetka feed."
+msgstr "Для товарів без бренду. Rozetka потрібен виробник: без нього такі товари не потраплять у фід Rozetka."
+
+#: inc/admin.php:463
+msgid "Quantity in stock"
+msgstr "Кількість у наявності"
+
+#: inc/admin.php:466
+msgid "For products in stock whose stock is not counted (Rozetka needs a number). Where the stock is counted, the feed gives the real number."
+msgstr "Для товарів у наявності без обліку запасів (Rozetka потрібне число). Де запаси враховуються, фід дає справжню кількість."
+
+#: inc/admin.php:470
+#: inc/admin.php:581
+#: inc/admin.php:597
+msgid "Google category"
+msgstr "Категорія Google"
+
+#: inc/admin.php:472
+msgid "e.g. 784 or Media > Books"
+msgstr "напр. 784 або Media > Books"
+
+#. translators: %s: link to the Google product taxonomy.
+#: inc/admin.php:477
+#, php-format
+msgid "For products whose category has no Google category of its own (it is set in Products → Categories). The number or the path from the %s."
+msgstr "Для товарів, у категорії яких немає своєї категорії Google (її задають у «Товари → Категорії»). Номер або шлях із %s."
+
+#: inc/admin.php:478
+msgid "Google product taxonomy"
+msgstr "таксономії товарів Google"
+
+#: inc/admin.php:485
+msgid "Save settings"
+msgstr "Зберегти налаштування"
+
+#: inc/admin.php:495
+#: inc/admin.php:536
+msgid "You cannot change the feeds."
+msgstr "Ви не можете змінювати фіди."
+
+#: inc/admin.php:552
+msgid "Marketplace feeds"
+msgstr "Фіди для маркетплейсів"
+
+#: inc/admin.php:553
+msgid "Do not add to feeds (Rozetka, Prom, Google)"
+msgstr "Не додавати у фіди (Rozetka, Prom, Google)"
+
+#: inc/admin.php:583
+#: inc/admin.php:600
+msgid "For the Google feed: the number or the path of the Google product taxonomy (e.g. 784 — “Media > Books”). Empty — of the parent category or from WooCommerce → Feeds."
+msgstr "Для фіда Google: номер або шлях таксономії товарів Google (напр. 784 — «Media > Books»). Порожньо — як у батьківської категорії або з «WooCommerce → Фіди»."
+
+#: inc/build.php:548
+msgid "This feed is off."
+msgstr "Цей фід вимкнено."
+
+#: inc/build.php:558
+msgid "The feed is being built — try again in a couple of minutes."
+msgstr "Фід збирається — спробуйте за кілька хвилин."
+
+#: inc/products.php:56
+msgid "Marked “Do not add to feeds”"
+msgstr "Позначено «Не додавати у фіди»"
+
+#: inc/products.php:58
+msgid "Hidden from the catalogue"
+msgstr "Прихований з каталогу"
+
+#: inc/products.php:60
+msgid "Protected with a password"
+msgstr "Захищений паролем"
+
+#: inc/products.php:105
+msgid "No price"
+msgstr "Немає ціни"
+
+#: inc/products.php:107
+msgid "No photo"
+msgstr "Немає фото"
+
+#: inc/writers.php:51
+msgid "Pre-order — Rozetka gets it when the product is on sale"
+msgstr "Передзамовлення — Rozetka отримає товар, коли він з’явиться у продажу"
+
+#: inc/writers.php:53
+msgid "No brand: Rozetka needs a manufacturer (Settings → Manufacturer)"
+msgstr "Немає бренду: Rozetka потрібен виробник (Налаштування → Виробник)"
+
+#: inc/writers.php:55
+msgid "Pre-order without a date — Google needs the date the product is on sale"
+msgstr "Передзамовлення без дати — Google потрібна дата появи у продажу"

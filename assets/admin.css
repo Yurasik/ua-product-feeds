@@ -1,0 +1,301 @@
+/* WooCommerce → “Feeds”. The width is limited: long lines of a wide screen are hard to read. */
+.uapf {
+	--uapf-accent: var(--wp-admin-theme-color, #2271b1);
+	--uapf-border: #c3c4c7;
+	--uapf-muted: #50575e;
+	max-width: 1040px;
+}
+
+.uapf__head {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 16px;
+	align-items: center;
+	padding-top: 9px;
+}
+
+.wrap.uapf .uapf__title {
+	padding: 0;
+}
+
+.uapf__tabs {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0 20px;
+	margin: 12px 0 20px;
+}
+
+.uapf__tab {
+	display: inline-flex;
+	gap: 8px;
+	align-items: center;
+	padding: 10px 4px;
+	border-bottom: 3px solid transparent;
+	color: var(--uapf-muted);
+	font-size: 14px;
+	text-decoration: none;
+}
+
+.uapf__tab:hover {
+	color: var(--uapf-accent);
+}
+
+.uapf__tab[aria-current] {
+	border-bottom-color: var(--uapf-accent);
+	color: #1d2327;
+	font-weight: 600;
+}
+
+.uapf__number {
+	min-width: 10px;
+	padding: 0 6px;
+	border-radius: 10px;
+	background: #dcdcde;
+	color: #1d2327;
+	font-size: 11px;
+	font-weight: 600;
+	line-height: 20px;
+	text-align: center;
+}
+
+.uapf .uapf__notice {
+	margin: 0 0 16px;
+}
+
+.uapf__lead {
+	margin: 0 0 16px;
+	color: var(--uapf-muted);
+	font-size: 14px;
+}
+
+.uapf__cards {
+	display: grid;
+	gap: 20px;
+	margin-bottom: 20px;
+}
+
+.uapf__card {
+	padding: 24px;
+	border: 1px solid var(--uapf-border);
+	border-radius: 4px;
+	background: #fff;
+}
+
+.uapf__card-head {
+	display: flex;
+	gap: 16px;
+	align-items: center;
+}
+
+.uapf__mark {
+	display: grid;
+	flex: none;
+	width: 40px;
+	height: 40px;
+	place-items: center;
+	border-radius: 8px;
+	background: color-mix(in srgb, var(--uapf-accent) 10%, #fff);
+	color: var(--uapf-accent);
+	font-size: 18px;
+	font-weight: 700;
+}
+
+.uapf__names {
+	flex: 1;
+	min-width: 0;
+}
+
+.uapf .uapf__name {
+	margin: 0;
+	padding: 0;
+	font-size: 16px;
+	line-height: 1.4;
+}
+
+.uapf .uapf__about {
+	margin: 2px 0 0;
+	color: var(--uapf-muted);
+}
+
+.uapf__state {
+	display: inline-flex;
+	gap: 6px;
+	align-items: center;
+	padding: 2px 10px 2px 8px;
+	border-radius: 12px;
+	background: #edfaef;
+	color: #005c12;
+	font-size: 12px;
+	font-weight: 500;
+	line-height: 20px;
+}
+
+.uapf__state::before {
+	flex: none;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: currentcolor;
+	content: "";
+}
+
+.uapf__state--building {
+	background: color-mix(in srgb, var(--uapf-accent) 10%, #fff);
+	color: var(--uapf-accent);
+}
+
+.uapf__state--old {
+	background: #fcf9e8;
+	color: #755100;
+}
+
+.uapf__state--off {
+	background: #f0f0f1;
+	color: var(--uapf-muted);
+}
+
+.uapf__address {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: stretch;
+	margin-top: 16px;
+}
+
+.uapf .uapf__url {
+	flex: 1 1 280px;
+	min-width: 0;
+	margin: 0;
+	background: #f6f7f7;
+	font-size: 13px;
+}
+
+.uapf .uapf__address .button {
+	display: inline-flex;
+	align-items: center;
+	margin: 0;
+}
+
+.uapf .uapf__address .button[hidden] {
+	display: none;
+}
+
+.uapf__facts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px 24px;
+	align-items: baseline;
+	margin-top: 16px;
+}
+
+.uapf__facts a {
+	font-weight: 500;
+}
+
+.uapf__help summary {
+	color: var(--uapf-accent);
+	font-weight: 500;
+	cursor: pointer;
+}
+
+/* The steps are read on a line of their own, under the facts. */
+.uapf__help[open] {
+	flex-basis: 100%;
+}
+
+.uapf__help ol {
+	max-width: 860px;
+	margin: 12px 0 0 18px;
+}
+
+.uapf__help li {
+	margin-bottom: 4px;
+	line-height: 1.6;
+}
+
+.uapf .uapf__off {
+	margin: 16px 0 0;
+	color: var(--uapf-muted);
+}
+
+.uapf__table {
+	width: 100%;
+	border: 1px solid var(--uapf-border);
+	border-collapse: collapse;
+	background: #fff;
+}
+
+.uapf__table th,
+.uapf__table td {
+	padding: 12px 16px;
+	border-bottom: 1px solid var(--uapf-border);
+	line-height: 1.5;
+	text-align: start;
+	overflow-wrap: anywhere;
+}
+
+.uapf__table th:first-child {
+	width: 36%;
+}
+
+.uapf__table th:last-child {
+	width: 22%;
+}
+
+.uapf__table a {
+	font-weight: 500;
+	text-decoration: none;
+}
+
+.uapf__table a:hover {
+	text-decoration: underline;
+}
+
+.uapf__feeds {
+	color: var(--uapf-muted);
+}
+
+@media (max-width: 782px) {
+
+	.uapf__card {
+		padding: 16px;
+	}
+
+	.uapf__card-head {
+		flex-wrap: wrap;
+		gap: 12px;
+	}
+
+	/* The state goes under the name, otherwise the name has no room. */
+	.uapf__names {
+		flex-basis: calc(100% - 60px);
+	}
+
+	.uapf__table thead {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+	}
+
+	.uapf__table tr {
+		display: block;
+		padding: 12px 14px;
+		border-bottom: 1px solid var(--uapf-border);
+	}
+
+	.uapf__table tr:last-child {
+		border-bottom: 0;
+	}
+
+	.uapf__table td {
+		display: block;
+		padding: 0;
+		border: 0;
+	}
+
+	.uapf__table td + td {
+		margin-top: 4px;
+	}
+}
